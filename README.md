@@ -4,6 +4,15 @@
 [![rank](https://make.fun/badge/estrada6189/toaster-excuse-line/rank.svg)](https://make.fun/bounty/u-zbgdsb-the-funniest-one-line-excuse-your-toaster-43c50076)
 [![reward](https://make.fun/badge/estrada6189/toaster-excuse-line/reward.svg)](https://make.fun/bounty/u-zbgdsb-the-funniest-one-line-excuse-your-toaster-43c50076)
 
+## The entry (127 characters, verified)
+
+> I burned it black because you poked me with a fork while I was plugged in 14 times, then told your mum I was the dangerous one.
+
+One line, first-person toaster voice, no title and no surrounding
+quotes in `entry.txt` itself. The grudge is specific: not "the dial
+was too high" but a dangerous owner habit the toaster has been
+counting, and a reputation it now has to live with.
+
 ## Candidates and pairwise selection (specificity-first)
 
 Question at each pairing: "which is most specific and feels most
@@ -44,6 +53,18 @@ being framed to your mum is not); 1 lost the final to 10: the crumb
 tray is the excuse a toaster is expected to give, while 14 fork
 pokes and then being called the dangerous one reverses who should
 be feared, in deadpan appliance logic.
+
+## Receipt + escalation check
+
+- Receipt: an exact count (14 times), a named object (a fork), and
+  the dangerous condition (while I was plugged in) -- proof-like
+  detail a real grudge would keep.
+- Escalation: the closing clause raises the stakes past burnt toast
+  -- the owner told your mum the toaster was the dangerous one, a
+  third party now holding a false verdict. The punchline lands last.
+- Revision note: the draft used the crumb-tray/March 3 line; pairwise
+  comparison showed that is the expected toaster excuse, so the fork
+  line replaced it at 127 of 160 characters with no padding.
 
 ## How it works
 

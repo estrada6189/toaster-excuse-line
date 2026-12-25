@@ -1,15 +1,19 @@
 """The Funniest One-Line Excuse Your Toaster Gave for Burning Your Breakfast.
 
-Draft: specificity-first candidates are documented in the README.
-The toaster needs a specific grudge, not a generic heat pun.
+Specificity-first selection (see README): the winner beat the
+crumb-tray finalist because a fork poked into a plugged-in toaster
+14 times is a receipt-like owner habit, and the closing escalation
+-- being framed to your mum as the dangerous one -- reverses who
+should be feared. Revised so the punchline stays in the back half
+and the act stays deliberate and first-person.
 """
 
 import os
 from pathlib import Path
 
 LINE = (
-    "I burned it black because my crumb tray still holds your March 3 "
-    "bagel, and the smoke alarm has started telling the landlord."
+    "I burned it black because you poked me with a fork while I was "
+    "plugged in 14 times, then told your mum I was the dangerous one."
 )
 
 
